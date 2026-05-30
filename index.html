@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calendar">
+        <header class="calendar-header">
+            <button id="prev" class="nav-btn" aria-label="Previous month">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M12 15L7 10L12 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <h2 id="month-year"></h2>
+            <button id="next" class="nav-btn" aria-label="Next month">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M8 5L13 10L8 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <button id="today" class="today-btn">Today</button>
+        </header>
+        <div class="calendar-grid">
+            <div class="weekday">Sun</div>
+            <div class="weekday">Mon</div>
+            <div class="weekday">Tue</div>
+            <div class="weekday">Wed</div>
+            <div class="weekday">Thu</div>
+            <div class="weekday">Fri</div>
+            <div class="weekday">Sat</div>
+        </div>
+        <div id="days" class="days-grid"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
